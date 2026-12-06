@@ -1,7 +1,7 @@
 url: https://aer-wsale.com/ws?action=apitest
-status: down
-code: 507
-responseTime: 14965
-lastUpdated: 2026-12-06T02:30:49.972Z
+status: up
+code: 200
+responseTime: 3106
+lastUpdated: 2026-12-06T03:34:52.987Z
 startTime: 2021-11-18T08:28:07.000Z
 generator: Upptime <https://github.com/upptime/upptime>
