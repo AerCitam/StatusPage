@@ -5,11 +5,11 @@
     "icon": "https://aer-wsale.com/img/favicon-1.ico",
     "slug": "aer-wsale",
     "status": "down",
-    "uptime": "99.36%",
-    "uptimeDay": "65.55%",
-    "uptimeWeek": "95.08%",
-    "uptimeMonth": "98.87%",
-    "uptimeYear": "96.75%",
+    "uptime": "99.34%",
+    "uptimeDay": "31.66%",
+    "uptimeWeek": "90.24%",
+    "uptimeMonth": "97.75%",
+    "uptimeYear": "96.65%",
     "time": 758,
     "timeDay": 16383,
     "timeWeek": 4773,
@@ -68,7 +68,7 @@
       "2026-07-18": 250,
       "2026-07-19": 74,
       "2026-07-20": 416,
-      "2026-12-06": 496
+      "2026-12-06": 984
     }
   },
   {
@@ -76,17 +76,17 @@
     "url": "https://aer-wsale.com/ws?action=apitest",
     "icon": "https://aer-wsale.com/img/favicon-1.ico",
     "slug": "drop-ship-api",
-    "status": "down",
-    "uptime": "99.37%",
-    "uptimeDay": "95.53%",
-    "uptimeWeek": "99.36%",
-    "uptimeMonth": "99.85%",
-    "uptimeYear": "96.84%",
+    "status": "up",
+    "uptime": "99.36%",
+    "uptimeDay": "61.67%",
+    "uptimeWeek": "94.52%",
+    "uptimeMonth": "98.74%",
+    "uptimeYear": "96.75%",
     "time": 749,
-    "timeDay": 6035,
-    "timeWeek": 2316,
-    "timeMonth": 977,
-    "timeYear": 652,
+    "timeDay": 4635,
+    "timeWeek": 2128,
+    "timeMonth": 961,
+    "timeYear": 651,
     "dailyMinutesDown": {
       "2026-05-22": 169,
       "2026-05-25": 140,
@@ -139,7 +139,7 @@
       "2026-07-18": 250,
       "2026-07-19": 74,
       "2026-07-20": 416,
-      "2026-12-06": 64
+      "2026-12-06": 552
     }
   },
   {
@@ -374,7 +374,7 @@
     "timeDay": 293,
     "timeWeek": 375,
     "timeMonth": 397,
-    "timeYear": 1188,
+    "timeYear": 1189,
     "dailyMinutesDown": {
       "2026-05-21": 49,
       "2026-05-22": 169,
@@ -545,7 +545,7 @@
     "timeDay": 3334,
     "timeWeek": 2714,
     "timeMonth": 2362,
-    "timeYear": 1660,
+    "timeYear": 1662,
     "dailyMinutesDown": {
       "2026-06-08": 84,
       "2026-06-09": 182,
