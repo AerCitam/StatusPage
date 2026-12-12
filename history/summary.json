@@ -7,9 +7,9 @@
     "status": "down",
     "uptime": "99.03%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "8.58%",
-    "uptimeMonth": "78.96%",
-    "uptimeYear": "95.09%",
+    "uptimeWeek": "7.08%",
+    "uptimeMonth": "78.62%",
+    "uptimeYear": "95.06%",
     "time": 755,
     "timeDay": 34,
     "timeWeek": 4117,
@@ -68,7 +68,7 @@
       "2026-07-18": 250,
       "2026-07-19": 74,
       "2026-07-20": 416,
-      "2026-12-12": 725,
+      "2026-12-12": 877,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -542,11 +542,11 @@
     "icon": "https://vapr.store/img/favicon.ico",
     "slug": "vapr",
     "status": "down",
-    "uptime": "99.44%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.86%",
-    "uptimeYear": "97.14%",
+    "uptime": "99.43%",
+    "uptimeDay": "89.41%",
+    "uptimeWeek": "98.49%",
+    "uptimeMonth": "98.51%",
+    "uptimeYear": "97.11%",
     "time": 1613,
     "timeDay": 0,
     "timeWeek": 2592,
@@ -608,7 +608,7 @@
       "2026-08-18": 23,
       "2026-08-23": 24,
       "2026-11-18": 500,
-      "2026-12-12": 0
+      "2026-12-12": 152
     }
   }
 ]
